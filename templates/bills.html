@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>All Bills</title>
+</head>
+<body>
+    <h2>All Bills</h2>
+    <table border="1">
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Item</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Total</th>
+        </tr>
+        {% for bill in bills %}
+        <tr>
+            <td>{{ bill.id }}</td>
+            <td>{{ bill.customer_name }}</td>
+            <td>{{ bill.item }}</td>
+            <td>{{ bill.quantity }}</td>
+            <td>{{ bill.price }}</td>
+            <td>{{ bill.total }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+    <br>
+    <a href="/">Add New Bill</a>
+</body>
+</html>
